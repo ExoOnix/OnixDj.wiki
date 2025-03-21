@@ -192,26 +192,34 @@ This is an example of using the Google provider, however others can be implement
     // frontend/server/routes/auth/[...].js
     const SIGN_IN_HANDLERS = {
         // ...
-        "google": async (user, account, profile, email, credentials) => {
+        google: async (user, account, profile, email, credentials) => {
             try {
-                const response = await fetch('http://backend:8000/api/dj-rest-auth/google/', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify({access_token: account.access_token}),
-                });
-                if (!response.ok) {
-                    throw new Error(JSON.stringify({ errors: "You are unable to sign up", status: false }))
-                }
-                const responseData = await response.json();
-                account["meta"] = responseData;           
-                return true;
-            } catch (error) {
-                console.error(error);
-                return false;
+            const response = await fetch(
+                "http://backend:8000/api/dj-rest-auth/google/",
+                {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({ access_token: account.access_token }),
+                },
+            );
+            if (!response.ok) {
+                throw new Error(
+                JSON.stringify({
+                    errors: "You are unable to sign up",
+                    status: false,
+                }),
+                );
             }
-        }
+            const responseData = await response.json();
+            account["meta"] = responseData;
+            return true;
+            } catch (error) {
+            console.error(error);
+            return false;
+            }
+        },
     }
     ```
     2. add Google provider to the providers array:
