@@ -1,4 +1,5 @@
 # OnixDj Wiki
+![image](https://github.com/user-attachments/assets/3487e33f-525a-4c86-a8e3-b6e53515f9f7)
 
 ## Introduction
 
