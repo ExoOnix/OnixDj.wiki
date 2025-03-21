@@ -239,3 +239,5 @@ This is an example of using the Google provider, however others can be implement
 
     })
     ```
+
+[Back](https://github.com/ExoOnix/OnixDj/wiki/Getting-Started)
