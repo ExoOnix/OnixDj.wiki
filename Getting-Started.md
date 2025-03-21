@@ -40,6 +40,4 @@ make prod
 This will:
 - Build all containers and serve them.
 
-## Whats next?
-
-Visit the customization guide to get to know the codebase.
+[Back](https://github.com/ExoOnix/OnixDj/wiki) [Next](https://github.com/ExoOnix/OnixDj/wiki/Customization)
