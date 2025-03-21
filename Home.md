@@ -34,4 +34,4 @@ This boilerplate is built on a solid tech stack to streamline development, inclu
 - ✅ **Production-ready setup** with Docker & `make`
 - ✅ **Easily extendable** for custom business logic
 
-[Next](https://github.com/ExoOnix/OnixDj/wiki/Customization)
+[Next](https://github.com/ExoOnix/OnixDj/wiki/Getting-Started)
